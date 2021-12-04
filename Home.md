@@ -25,7 +25,7 @@ Primero se validará el usuario y la contraseña, seguido de esto se llama al m�
 
 - Doctores: La clase paciente tiene el objetivo de ser la que representa a los datos de los doctores en el sistema, tiene los atributos docId (identificador del doctor), docNombre (nombre del doctor) y docEspecialidad (especialidad del dosctor). Contiene los getterrs (obtener información del los atributos de la clase) y setters (guardar datos de los atributos en la clase).
 
--Loader: El propósito de esta clase es cargar y guardar en los archivos predeterminados la información de pacientes, citas, doctores o usuarios proporcionada. Contiene los métodos para abrir y cerrar los documentos de texto, así como métodos para verificar su existencia y reemplazar los que no existen, además realiza la lectura de estos archivos para que se encuentren disponibles en el sistema.
+- Loader: El propósito de esta clase es cargar y guardar en los archivos predeterminados la información de pacientes, citas, doctores o usuarios proporcionada. Contiene los métodos para abrir y cerrar los documentos de texto, así como métodos para verificar su existencia y reemplazar los que no existen, además realiza la lectura de estos archivos para que se encuentren disponibles en el sistema.
 
 
 GUÍAS
